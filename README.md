@@ -21,10 +21,6 @@ Random Number Guessing is a simple Python game in which the computer generates a
 3. Open the project folder in VS Code.
 4. Run the following command:
 
-
-![Game Output]
-(screenshots/game-output.png)
-
 ## Developed By
 
 Soham Todkar
